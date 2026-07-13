@@ -15,6 +15,7 @@
 
 \usage{
 simple_sparse_array(i, v, dim = NULL, dimnames = NULL)
+simple_sparse_zero_array(dim, mode = "double")
 
 as.simple_sparse_array(x)
 is.simple_sparse_array(x)
@@ -35,6 +36,7 @@ drop_simple_sparse_array(x)
           used as names for the dimensions.  If the list is shorter
           than the number of dimensions, it is extended by \code{NULL}'s to
           the length required.}
+\item{mode}{Character string specifying the mode of the values.}
 \item{x}{An \R object; an object of class \code{simple_sparse_array}
 	  (see Note).}
 \item{higher}{Option to use the dimensions of the values (see Note).}
@@ -47,6 +49,9 @@ drop_simple_sparse_array(x)
   a class of \dQuote{lightweight} sparse arrays, 
   represented by index matrices and value vectors.
   Currently, only methods for indexing and coercion are implemented.
+
+  \code{simple_sparse_zero_array} is a convenience function for the
+  creation of empty arrays.
 }
 \note{
   The \emph{zero} element is defined as \code{vector(typeof(v), 1L)},

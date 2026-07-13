@@ -1,4 +1,4 @@
-3f29674638df250f5946fd02dac23f2d *DESCRIPTION
+261d45545b714c71b565abc7e655aab3 *DESCRIPTION
 2c0c220f2e56211f794f12902971180d *NAMESPACE
 77c5ebf37055a0dd494b8d60eae9985b *R/abind.R
 b94f005638ee208bb4417ccb4893aa68 *R/apply.R
@@ -14,7 +14,7 @@ fcbdd0a1a079444120715c6abf3ddbae *R/crossprod.R
 d5e4976e869418e73823e386751b5650 *inst/po/en@quot/LC_MESSAGES/R-slam.mo
 21736500a7b5530d1c2d5e75faee4c35 *man/abind.Rd
 b549d8099a6034335d09c825532c0fca *man/apply.Rd
-25e47cf7aa50b0208236984ab03c1d35 *man/array.Rd
+744eabd4826a11cb0edb5d402071aa1f *man/array.Rd
 57ab89e1ab8f7af331b824054f9a22a0 *man/crossprod.Rd
 235fd0cf801c0a5859081b7f3382b44e *man/foreign.Rd
 fe92df7e4975cab4bae517a896dbb119 *man/matrix.Rd
@@ -52,8 +52,8 @@ f48c756b0c0db0961b8959f478fedb71 *tests/stm.R
 d39141a68d98a2d3281f1242681af5ed *tests/stm.Rout.save
 c08e0dd2853dd24d35c71fb05b0c3998 *tests/stm_apply.R
 6d6c5b37fc83131692759b25f3b0dd75 *tests/stm_apply.Rout.save
-6ec22193d6ab30c20bdcf70bab31075a *tests/stm_rollup.R
-6e91ba7a9e6d272a8149b030aa0ee147 *tests/stm_rollup.Rout.save
+d1e206f625af791c5455d58eabb9440a *tests/stm_rollup.R
+6e26b6202ecd0d909bea08540dd37d84 *tests/stm_rollup.Rout.save
 0a44fc6c35f124d6e97e973abeddec5e *tests/stm_subassign.R
 b3f5ab7d9d4821c0ba990baf4f617749 *tests/stm_subassign.Rout.save
 3c189e5d8a81829b28d4d548dfc143df *tests/stm_ttcrossprod.R

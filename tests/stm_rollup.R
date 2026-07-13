@@ -86,7 +86,7 @@ z <- reduce_simple_sparse_array(z, order = TRUE)
 z <- as.simple_triplet_matrix(z)
 identical(z,
 	  .Call(slam:::R_row_tsums, s, rep(factor(1L), ncol(s)), 
-		TRUE, TRUE, TRUE))
+		TRUE, TRUE, FALSE))
 
 s$v <- as.complex(s$v)
 
