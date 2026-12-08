@@ -141,7 +141,8 @@ k
 try(x[k])			## not allowed
 
 x[c(TRUE, FALSE)]
-x[c(TRUE, FALSE),]
+## R 4.7.0 added a warning ...
+suppressWarnings(x[c(TRUE, FALSE),])
 
 
 ##

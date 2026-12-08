@@ -1,7 +1,7 @@
 
-R version 3.3.1 (2016-06-21) -- "Bug in Your Hair"
-Copyright (C) 2016 The R Foundation for Statistical Computing
-Platform: i686-pc-linux-gnu (32-bit)
+R Under development (unstable) (2026-12-08 r91042) -- "Unsuffered Consequences"
+Copyright (C) 2026 The R Foundation for Statistical Computing
+Platform: x86_64-pc-linux-gnu
 
 R is free software and comes with ABSOLUTELY NO WARRANTY.
 You are welcome to redistribute it under certain conditions.
@@ -279,7 +279,8 @@ Error in x[k] : subscript out of bounds
 > 
 > x[c(TRUE, FALSE)]
 [1] 1 3 5
-> x[c(TRUE, FALSE),]
+> ## R 4.7.0 added a warning ...
+> suppressWarnings(x[c(TRUE, FALSE),])
      [,1] [,2]
 [1,]    1    4
 [2,]    3    6
@@ -329,4 +330,4 @@ Error in `[.simple_triplet_matrix`(s, a) : Invalid subscript type: list.
 > 
 > proc.time()
    user  system elapsed 
-  0.228   0.024   0.246 
+  0.138   0.022   0.144 

@@ -1,4 +1,4 @@
-261d45545b714c71b565abc7e655aab3 *DESCRIPTION
+26b0ee6d1b842c7e405d0ae455c895a8 *DESCRIPTION
 2c0c220f2e56211f794f12902971180d *NAMESPACE
 77c5ebf37055a0dd494b8d60eae9985b *R/abind.R
 b94f005638ee208bb4417ccb4893aa68 *R/apply.R
@@ -36,8 +36,8 @@ dc088b0ac562f358ced61cdedbbf757d *src/apply.c
 0163073a0b1bc0d95defebb7bbeebcdd *tests/crossprod.R
 50af4aa7903c8644aa566f8fa887ecdb *tests/crossprod.Rout.save
 bc27d868d522803f1ea436592cbc98f1 *tests/dimgets.R
-dfcbc70af3d4b50789fa02dd7be4763b *tests/extract.R
-40bf4d8df26eef6e614cb8da674b1639 *tests/extract.Rout.save
+32b987e63f3dbb61c04d05617aaa55db *tests/extract.R
+f3f187f982c35834da512bee004a3fd1 *tests/extract.Rout.save
 a3f7839ed3a231dc02f704df7333ba70 *tests/matrix.R
 b86c28c833275f95a0640bda242e0cbb *tests/matrix.Rout.save
 1aedaf99201b77a1074e9118bc5704d2 *tests/matrix_dimnames.R
