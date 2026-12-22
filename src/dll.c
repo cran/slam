@@ -53,5 +53,6 @@ void R_init_slam(DllInfo *dll)
 {
     R_registerRoutines(dll, NULL, CallEntries, NULL, ExternalEntries);
     R_useDynamicSymbols(dll, FALSE);
+    R_forceSymbols(dll, TRUE);
 }
 
